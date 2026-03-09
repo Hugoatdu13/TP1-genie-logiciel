@@ -2,7 +2,7 @@ package tp_git;
 
 import java.util.ArrayList;
 import java.util.List;
-
+// J'aime aussi les pizzas a l'ananas
 public class System_hospitalier {
 
     private List<Requête> listRequetes;
@@ -40,7 +40,7 @@ public class System_hospitalier {
 
     private String comparerDonnes() {
         
-        return "Cluster trouvé";
+        return "Cluster trouvé"; // c très sympa
     }
 
 }
